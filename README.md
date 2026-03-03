@@ -82,3 +82,35 @@ _Note: `tacticians-academy` uses [`pnpm`](https://pnpm.io) rather than `npm` for
 
 ### What you can do
 To get started, find an unimplemented issue from the [current Set milestone](#current-set-support) (or alternatively from a past set). Champion abilities are a good place to start – you can refer to spell data in [`academy-library/champions`](https://github.com/tacticians-academy/academy-library/blob/main/dist/set6/champions.ts?ts=2). Then, using existing implementations in [`set6/champions`](src/sim/data/set6/champions.ts?ts=2) as a template, give it a try!
+
+## Migration Map
+
+### React & Typescript Migration
+
+- `src/store/store.ts` -> `/frontend/src/store/store.ts` (Vue Reactivity -> Zustand)
+- `src/sim/loop.ts` -> `/frontend/src/hooks/useGameLoop.ts` (React Hook)
+- `src/ui/App.vue` -> `/frontend/src/ui/App.tsx`
+- `src/ui/main.ts` -> `/frontend/src/main.tsx`
+- `src/ui/components/SetsFooter.vue` -> `/frontend/src/ui/components/SetsFooter.tsx`
+- `src/ui/components/HexBoard.vue` -> `/frontend/src/ui/components/HexBoard.tsx`
+- `src/ui/components/UnitCircle.vue` -> `/frontend/src/ui/components/UnitCircle.tsx`
+- `src/ui/components/UnitOverlay.vue` -> `/frontend/src/ui/components/UnitOverlay.tsx`
+- `src/ui/components/RolldownShop.vue` -> `/frontend/src/ui/components/RolldownShop.tsx`
+
+**Sidebar**
+- `src/ui/components/Sidebar/SidebarContainer.vue` -> `/frontend/src/ui/components/Sidebar/SidebarContainer.tsx`
+- `src/ui/components/Sidebar/ManageTeams.vue` -> `/frontend/src/ui/components/Sidebar/ManageTeams.tsx`
+- `src/ui/components/Sidebar/SelectPlayers.vue` -> `/frontend/src/ui/components/Sidebar/SelectPlayers.tsx`
+- `src/ui/components/Sidebar/SelectPlayersAugments.vue` -> `/frontend/src/ui/components/Sidebar/SelectPlayersAugments.tsx`
+- `src/ui/components/Sidebar/SelectPlayersAugmentsEntry.vue` -> `/frontend/src/ui/components/Sidebar/SelectPlayersAugmentsEntry.tsx`
+- `src/ui/components/Sidebar/SelectUnits.vue` -> `/frontend/src/ui/components/Sidebar/SelectUnits.tsx`
+- `src/ui/components/Sidebar/SelectUnitsComp.vue` -> `/frontend/src/ui/components/Sidebar/SelectUnitsComp.tsx`
+- `src/ui/components/Sidebar/SelectItems.vue` -> `/frontend/src/ui/components/Sidebar/SelectItems.tsx`
+- `src/ui/components/Sidebar/RolldownSetup.vue` -> `/frontend/src/ui/components/Sidebar/RolldownSetup.tsx`
+- `src/ui/components/Sidebar/DisplayTrait.vue` -> `/frontend/src/ui/components/Sidebar/DisplayTrait.tsx`
+
+**Effects**
+- `src/ui/components/Effects/HexEffect.vue` -> `/frontend/src/ui/components/Effects/HexEffect.tsx`
+- `src/ui/components/Effects/ProjectileEffect.vue` -> `/frontend/src/ui/components/Effects/ProjectileEffect.tsx`
+- `src/ui/components/Effects/ShapeEffect.vue` -> `/frontend/src/ui/components/Effects/ShapeEffect.tsx`
+- `src/ui/components/Effects/TargetEffect.vue` -> `/frontend/src/ui/components/Effects/TargetEffect.tsx`
